@@ -3,10 +3,14 @@
 # TEMP DISABLED: 142.250.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 172.217.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 
+# DISCORD STATIC IP RANGES TEMPORARILY DISABLED.
+# ASSUMPTION: Discord destinations, including voice traffic, are expected to be routed
+# dynamically using the Discord domain names listed in domains.txt and dnsmasq/ipset.
+# Static ranges are disabled because they may be shared CDN/cloud infrastructure or become outdated.
 # discord.com
 
 # TEMP DISABLED: 3.128.0.0/9 — очень широкая подсеть /9 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-5.79.64.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 5.79.64.0/18
 # TEMP DISABLED: 8.0.0.0/13 — очень широкая подсеть /13 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 8.32.0.0/11 — очень широкая подсеть /11 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 13.32.0.0/12 — очень широкая подсеть /12 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
@@ -17,33 +21,33 @@
 # TEMP DISABLED: 18.64.0.0/10 — очень широкая подсеть /10 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 18.128.0.0/9 — очень широкая подсеть /9 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 23.82.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-23.227.32.0/19
-34.3.0.0/23
+# TEMP DISABLED (Discord static IP; use domain-based routing): 23.227.32.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 34.3.0.0/23
 #34.64.0.0/10
 # TEMP DISABLED: 34.128.0.0/10 — очень широкая подсеть /10 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-37.1.216.0/21
-37.48.64.0/18
-45.134.10.0/24
+# TEMP DISABLED (Discord static IP; use domain-based routing): 37.1.216.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 37.48.64.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 45.134.10.0/24
 # TEMP DISABLED: 51.81.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 52.84.0.0/14 — очень широкая подсеть /14 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 52.222.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 54.224.0.0/11 — очень широкая подсеть /11 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-64.31.0.0/18
-64.120.0.0/18
-64.233.160.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 64.31.0.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 64.120.0.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 64.233.160.0/19
 # TEMP DISABLED: 65.8.0.0/14 — очень широкая подсеть /14 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-69.162.64.0/18
-70.32.0.0/20
-74.63.192.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 69.162.64.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 70.32.0.0/20
+# TEMP DISABLED (Discord static IP; use domain-based routing): 74.63.192.0/18
 # TEMP DISABLED: 74.125.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 #75.2.0.0/17
 # TEMP DISABLED: 76.223.0.0/17 — очень широкая подсеть /17 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-77.247.183.144/28
-78.157.209.168/29
-81.17.16.0/20
-81.171.0.0/19
-82.192.64.0/19
-94.229.72.112/28
+# TEMP DISABLED (Discord static IP; use domain-based routing): 77.247.183.144/28
+# TEMP DISABLED (Discord static IP; use domain-based routing): 78.157.209.168/29
+# TEMP DISABLED (Discord static IP; use domain-based routing): 81.17.16.0/20
+# TEMP DISABLED (Discord static IP; use domain-based routing): 81.171.0.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 82.192.64.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 94.229.72.112/28
 # TEMP DISABLED: 99.83.128.0/17 — очень широкая подсеть /17 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 99.84.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 99.86.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
@@ -56,42 +60,42 @@
 # TEMP DISABLED: 142.250.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 143.204.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 162.158.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-162.210.192.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 162.210.192.0/21
 # TEMP DISABLED: 166.117.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-170.178.160.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 170.178.160.0/19
 # TEMP DISABLED: 172.64.0.0/13 — очень широкая подсеть /13 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 172.217.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-172.241.208.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 172.241.208.0/21
 # TEMP DISABLED: 172.253.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 173.194.0.0/16 — очень широкая подсеть /16 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-173.208.64.0/18
-173.234.144.0/20
-185.107.56.0/24
-188.114.96.0/22
-192.157.48.0/20
+# TEMP DISABLED (Discord static IP; use domain-based routing): 173.208.64.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 173.234.144.0/20
+# TEMP DISABLED (Discord static IP; use domain-based routing): 185.107.56.0/24
+# TEMP DISABLED (Discord static IP; use domain-based routing): 188.114.96.0/22
+# TEMP DISABLED (Discord static IP; use domain-based routing): 192.157.48.0/20
 # TEMP DISABLED: 192.178.0.0/15 — слишком широкая сеть; захватывает посторонние адреса (включая Google 192.178.24.142). Оставлено на разбор позже.
-199.115.112.0/21
-204.11.56.0/23
-207.244.64.0/18
-208.91.196.0/23
-208.115.192.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 199.115.112.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 204.11.56.0/23
+# TEMP DISABLED (Discord static IP; use domain-based routing): 207.244.64.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 208.91.196.0/23
+# TEMP DISABLED (Discord static IP; use domain-based routing): 208.115.192.0/18
 # TEMP DISABLED: 209.85.128.0/17 — очень широкая подсеть /17 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-212.7.208.0/22
-212.32.224.0/19
-212.92.104.0/21
-216.58.192.0/19
-216.137.32.0/19
-216.245.192.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 212.7.208.0/22
+# TEMP DISABLED (Discord static IP; use domain-based routing): 212.32.224.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 212.92.104.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 216.58.192.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 216.137.32.0/19
+# TEMP DISABLED (Discord static IP; use domain-based routing): 216.245.192.0/19
 
 # discord.gg
 
-5.200.14.128/25
+# TEMP DISABLED (Discord static IP; use domain-based routing): 5.200.14.128/25
 # TEMP DISABLED: 34.0.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 34.2.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 35.192.0.0/12 — очень широкая подсеть /12 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 35.208.0.0/12 — очень широкая подсеть /12 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
-66.22.192.0/18
-138.128.136.0/21
+# TEMP DISABLED (Discord static IP; use domain-based routing): 66.22.192.0/18
+# TEMP DISABLED (Discord static IP; use domain-based routing): 138.128.136.0/21
 # TEMP DISABLED: 162.158.0.0/15 — очень широкая подсеть /15 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 # TEMP DISABLED: 172.64.0.0/13 — очень широкая подсеть /13 (от 32 768 IPv4-адресов); временно отключена до проверки назначения и состава сети.
 
