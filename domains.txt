@@ -79,3 +79,4 @@ ytimg.com
 telesco.pe
 discord.media
 discordapp.net
+rutracker.org
