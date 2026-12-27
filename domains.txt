@@ -82,3 +82,5 @@ discordapp.net
 rutracker.org
 rutracker.cc
 rutrk.org
+greeninvoice.co.il
+morning.co
